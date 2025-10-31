@@ -1,0 +1,22 @@
+[2025-10-18T17:54:00.068+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-10-18T17:54:00.095+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: etl_github_issues_to_s3.transform_issues manual__2025-10-18T17:52:04.229582+00:00 [queued]>
+[2025-10-18T17:54:00.111+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: etl_github_issues_to_s3.transform_issues manual__2025-10-18T17:52:04.229582+00:00 [queued]>
+[2025-10-18T17:54:00.112+0000] {taskinstance.py:2865} INFO - Starting attempt 1 of 2
+[2025-10-18T17:54:00.139+0000] {taskinstance.py:2888} INFO - Executing <Task(PythonOperator): transform_issues> on 2025-10-18 17:52:04.229582+00:00
+[2025-10-18T17:54:00.152+0000] {standard_task_runner.py:72} INFO - Started process 162 to run task
+[2025-10-18T17:54:00.158+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'etl_github_issues_to_s3', 'transform_issues', 'manual__2025-10-18T17:52:04.229582+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/git_issues_to_s3.py', '--cfg-path', '/tmp/tmprld69zut']
+[2025-10-18T17:54:00.163+0000] {standard_task_runner.py:105} INFO - Job 6: Subtask transform_issues
+[2025-10-18T17:54:00.240+0000] {task_command.py:467} INFO - Running <TaskInstance: etl_github_issues_to_s3.transform_issues manual__2025-10-18T17:52:04.229582+00:00 [running]> on host 58bc48705308
+[2025-10-18T17:54:00.434+0000] {taskinstance.py:3131} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='aissueflow' AIRFLOW_CTX_DAG_ID='etl_github_issues_to_s3' AIRFLOW_CTX_TASK_ID='transform_issues' AIRFLOW_CTX_EXECUTION_DATE='2025-10-18T17:52:04.229582+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-18T17:52:04.229582+00:00'
+[2025-10-18T17:54:00.436+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-10-18T17:54:02.756+0000] {warnings.py:110} WARNING - /home/***/.local/lib/python3.11/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+
+[2025-10-18T17:55:32.522+0000] {job.py:229} INFO - Heartbeat recovered after 87.24 seconds
+[2025-10-18T17:55:48.552+0000] {git_issues_to_s3.py:342} INFO - Wrote processed Parquet → /opt/airflow/data/exports/issues_processed_2025-10-18.parquet
+[2025-10-18T17:55:48.570+0000] {python.py:240} INFO - Done. Returned value was: /opt/***/data/exports/issues_processed_2025-10-18.parquet
+[2025-10-18T17:55:48.623+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-10-18T17:55:48.624+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=etl_github_issues_to_s3, task_id=transform_issues, run_id=manual__2025-10-18T17:52:04.229582+00:00, execution_date=20251018T175204, start_date=20251018T175400, end_date=20251018T175548
+[2025-10-18T17:55:48.684+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-10-18T17:55:48.727+0000] {taskinstance.py:3900} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-10-18T17:55:48.729+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

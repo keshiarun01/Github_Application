@@ -1,0 +1,345 @@
+[2025-10-27T19:07:44.607+0000] {processor.py:186} INFO - Started process (PID=72) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:07:44.618+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:07:44.713+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:07:44.703+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:07:49.837+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:07:49.857+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:07:50.494+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:07:50.492+0000] {override.py:1900} INFO - Created Permission View: can read on DAG:embeddings_to_milvus_uppercase
+[2025-10-27T19:07:50.537+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:07:50.536+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG:embeddings_to_milvus_uppercase
+[2025-10-27T19:07:50.576+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:07:50.575+0000] {override.py:1900} INFO - Created Permission View: can edit on DAG:embeddings_to_milvus_uppercase
+[2025-10-27T19:07:50.592+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:07:50.592+0000] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:embeddings_to_milvus_uppercase
+[2025-10-27T19:07:50.607+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:07:50.606+0000] {override.py:1900} INFO - Created Permission View: can read on DAG Run:embeddings_to_milvus_uppercase
+[2025-10-27T19:07:50.623+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:07:50.622+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:embeddings_to_milvus_uppercase
+[2025-10-27T19:07:50.638+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:07:50.638+0000] {override.py:1900} INFO - Created Permission View: can create on DAG Run:embeddings_to_milvus_uppercase
+[2025-10-27T19:07:50.640+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:07:50.639+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:07:50.682+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:07:50.681+0000] {dag.py:3262} INFO - Creating ORM DAG for embeddings_to_milvus_uppercase
+[2025-10-27T19:07:50.685+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:07:50.685+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:07:50.793+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 6.256 seconds
+[2025-10-27T19:08:22.019+0000] {processor.py:186} INFO - Started process (PID=84) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:08:22.032+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:08:22.088+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:08:22.084+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:08:24.059+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:08:24.222+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:08:24.868+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:08:24.865+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:08:25.347+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:08:25.347+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:08:26.024+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 4.079 seconds
+[2025-10-27T19:08:56.593+0000] {processor.py:186} INFO - Started process (PID=92) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:08:56.596+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:08:56.605+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:08:56.605+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:08:57.158+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:08:57.163+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:08:57.217+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:08:57.216+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:08:57.294+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:08:57.293+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:08:57.342+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 0.762 seconds
+[2025-10-27T19:09:27.591+0000] {processor.py:186} INFO - Started process (PID=100) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:09:27.593+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:09:27.600+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:09:27.599+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:09:27.977+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:09:27.982+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:09:28.038+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:09:28.036+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:09:28.076+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:09:28.076+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:09:28.124+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 0.543 seconds
+[2025-10-27T19:09:58.500+0000] {processor.py:186} INFO - Started process (PID=108) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:09:58.507+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:09:58.520+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:09:58.519+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:10:03.671+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:10:03.699+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:10:04.610+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:10:04.574+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:10:05.184+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:10:05.175+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:10:05.572+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 7.112 seconds
+[2025-10-27T19:10:39.142+0000] {processor.py:186} INFO - Started process (PID=115) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:10:39.191+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:10:39.650+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:10:39.624+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:10:50.523+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:10:50.633+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:10:52.336+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:10:52.328+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:10:53.082+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:10:53.081+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:10:53.726+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 15.998 seconds
+[2025-10-27T19:11:24.596+0000] {processor.py:186} INFO - Started process (PID=129) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:11:24.601+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:11:24.664+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:11:24.653+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:11:25.870+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:11:25.882+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:11:25.966+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:11:25.965+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:11:26.019+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:11:26.018+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:11:26.094+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 1.552 seconds
+[2025-10-27T19:11:57.862+0000] {processor.py:186} INFO - Started process (PID=137) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:11:58.078+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:11:58.208+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:11:58.147+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:12:28.486+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:12:28.111+0000] {timeout.py:68} ERROR - Process timed out, PID: 137
+[2025-10-27T19:12:28.967+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:12:28.508+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/embeddings_to_milvus.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/embeddings_to_milvus.py", line 9, in <module>
+    from pymilvus import (
+  File "/home/airflow/.local/lib/python3.11/site-packages/pymilvus/__init__.py", line 13, in <module>
+    from .client import __version__
+  File "/home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py", line 6, in <module>
+    from pkg_resources import DistributionNotFound, get_distribution
+  File "/home/airflow/.local/lib/python3.11/site-packages/pkg_resources/__init__.py", line 3660, in <module>
+    @_call_aside
+     ^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/pkg_resources/__init__.py", line 3644, in _call_aside
+    f(*args, **kwargs)
+  File "/home/airflow/.local/lib/python3.11/site-packages/pkg_resources/__init__.py", line 3685, in _initialize_master_working_set
+    tuple(dist.activate(replace=False) for dist in working_set)
+  File "/home/airflow/.local/lib/python3.11/site-packages/pkg_resources/__init__.py", line 3685, in <genexpr>
+    tuple(dist.activate(replace=False) for dist in working_set)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/pkg_resources/__init__.py", line 3143, in activate
+    fixup_namespace_packages(self.location)
+  File "/home/airflow/.local/lib/python3.11/site-packages/pkg_resources/__init__.py", line 2585, in fixup_namespace_packages
+    subpath = _handle_ns(package, path_item)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/pkg_resources/__init__.py", line 2475, in _handle_ns
+    spec = importer.find_spec(packageName)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1634, in find_spec
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/utils/timeout.py", line 69, in handle_timeout
+    raise AirflowTaskTimeout(self.error_message)
+airflow.exceptions.AirflowTaskTimeout: DagBag import timeout for /opt/airflow/dags/embeddings_to_milvus.py after 30.0s.
+Please take a look at these docs to improve your DAG import time:
+* https://airflow.apache.org/docs/apache-airflow/2.10.2/best-practices.html#top-level-python-code
+* https://airflow.apache.org/docs/apache-airflow/2.10.2/best-practices.html#reducing-dag-complexity, PID: 137
+[2025-10-27T19:12:29.168+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:12:29.208+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:17:01.624+0000] {processor.py:186} INFO - Started process (PID=150) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:17:01.639+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:17:01.738+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:17:01.695+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:17:16.521+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:17:16.707+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:17:18.837+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:17:18.831+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:17:18.996+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:17:18.996+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:17:19.440+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 18.209 seconds
+[2025-10-27T19:17:19.798+0000] {processor.py:186} INFO - Started process (PID=152) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:17:19.804+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:17:19.814+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:17:19.809+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:17:50.470+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:17:48.550+0000] {timeout.py:68} ERROR - Process timed out, PID: 152
+[2025-10-27T19:18:19.655+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:17:52.565+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/embeddings_to_milvus.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/embeddings_to_milvus.py", line 9, in <module>
+    from pymilvus import (
+  File "/home/airflow/.local/lib/python3.11/site-packages/pymilvus/__init__.py", line 14, in <module>
+    from .client.abstract import AnnSearchRequest, Hit, Hits, RRFRanker, SearchResult, WeightedRanker
+  File "/home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/abstract.py", line 10, in <module>
+    from . import entity_helper, utils
+  File "/home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/entity_helper.py", line 583, in <module>
+    dynamic_output_fields: Optional[List] = None,
+                           ~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.11/typing.py", line 376, in inner
+    return cached(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/typing.py", line 502, in __getitem__
+    return self._getitem(self, parameters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/typing.py", line 727, in Optional
+    return Union[arg, type(None)]
+           ~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/typing.py", line 376, in inner
+    return cached(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/typing.py", line 502, in __getitem__
+    return self._getitem(self, parameters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/typing.py", line 720, in Union
+    return _UnionGenericAlias(self, parameters, name="Optional")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/typing.py", line 1376, in __init__
+    def __init__(self, origin, args, *, inst=True, name=None,
+    
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/utils/timeout.py", line 69, in handle_timeout
+    raise AirflowTaskTimeout(self.error_message)
+airflow.exceptions.AirflowTaskTimeout: DagBag import timeout for /opt/airflow/dags/embeddings_to_milvus.py after 30.0s.
+Please take a look at these docs to improve your DAG import time:
+* https://airflow.apache.org/docs/apache-airflow/2.10.2/best-practices.html#top-level-python-code
+* https://airflow.apache.org/docs/apache-airflow/2.10.2/best-practices.html#reducing-dag-complexity, PID: 152
+[2025-10-27T19:18:21.821+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:18:21.841+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:18:22.837+0000] {processor.py:186} INFO - Started process (PID=153) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:18:22.841+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:18:22.847+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:18:22.846+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:18:24.321+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:18:24.348+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:18:24.442+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:18:24.439+0000] {taskinstance.py:3312} ERROR - {'DAG Id': 'embeddings_to_milvus_uppercase', 'Task Id': 'embed_and_insert', 'Run Id': 'manual__2025-10-27T19:10:37.740943+00:00', 'Hostname': '58f5f87f7081', 'External Executor Id': 'f783b89a-2b40-4723-8445-a2a57e2f692f'}
+[2025-10-27T19:18:24.528+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:18:24.528+0000] {taskinstance.py:1225} INFO - Marking task as FAILED. dag_id=embeddings_to_milvus_uppercase, task_id=embed_and_insert, run_id=manual__2025-10-27T19:10:37.740943+00:00, execution_date=20251027T191037, start_date=20251027T191135, end_date=20251027T191824
+[2025-10-27T19:18:24.575+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:18:24.574+0000] {processor.py:876} INFO - Executed callback for <TaskInstance: embeddings_to_milvus_uppercase.embed_and_insert manual__2025-10-27T19:10:37.740943+00:00 [failed]> in state failed
+[2025-10-27T19:18:25.316+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:18:25.314+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:18:25.345+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:18:25.344+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:18:25.409+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 2.660 seconds
+[2025-10-27T19:18:55.925+0000] {processor.py:186} INFO - Started process (PID=160) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:18:55.928+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:18:55.932+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:18:55.931+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:18:57.083+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:18:57.102+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:18:57.156+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:18:57.155+0000] {taskinstance.py:3312} ERROR - {'DAG Id': 'embeddings_to_milvus_uppercase', 'Task Id': 'embed_and_insert', 'Run Id': 'manual__2025-10-27T19:10:37.740943+00:00', 'Hostname': '58f5f87f7081', 'External Executor Id': 'f783b89a-2b40-4723-8445-a2a57e2f692f'}
+[2025-10-27T19:18:57.198+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:18:57.197+0000] {taskinstance.py:1225} INFO - Marking task as FAILED. dag_id=embeddings_to_milvus_uppercase, task_id=embed_and_insert, run_id=manual__2025-10-27T19:10:37.740943+00:00, execution_date=20251027T191037, start_date=20251027T191135, end_date=20251027T191857
+[2025-10-27T19:18:57.221+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:18:57.220+0000] {processor.py:876} INFO - Executed callback for <TaskInstance: embeddings_to_milvus_uppercase.embed_and_insert manual__2025-10-27T19:10:37.740943+00:00 [failed]> in state failed
+[2025-10-27T19:18:57.268+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:18:57.267+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:18:57.293+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:18:57.293+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:18:57.324+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 1.415 seconds
+[2025-10-27T19:19:27.511+0000] {processor.py:186} INFO - Started process (PID=166) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:19:27.513+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:19:27.515+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:19:27.515+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:19:28.146+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:19:28.153+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:19:28.196+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:19:28.195+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:19:28.219+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:19:28.218+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:19:28.248+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 0.750 seconds
+[2025-10-27T19:19:58.479+0000] {processor.py:186} INFO - Started process (PID=174) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:19:58.482+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:19:58.485+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:19:58.484+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:19:59.045+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:19:59.051+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:19:59.102+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:19:59.102+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:19:59.140+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:19:59.139+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:19:59.172+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 0.707 seconds
+[2025-10-27T19:20:29.479+0000] {processor.py:186} INFO - Started process (PID=182) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:20:29.481+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:20:29.484+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:20:29.484+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:20:29.962+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:20:29.970+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:20:30.010+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:20:30.010+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:20:30.034+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:20:30.033+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:20:30.065+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 0.600 seconds
+[2025-10-27T19:21:00.451+0000] {processor.py:186} INFO - Started process (PID=190) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:21:00.454+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:21:00.458+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:21:00.457+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:21:01.020+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:21:01.028+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:21:01.080+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:21:01.079+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:21:01.102+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:21:01.102+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:21:01.138+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 0.709 seconds
+[2025-10-27T19:21:31.903+0000] {processor.py:186} INFO - Started process (PID=198) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:21:31.908+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:21:31.933+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:21:31.925+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:21:32.604+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:21:32.610+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:21:32.681+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:21:32.681+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:21:32.719+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:21:32.719+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:21:32.766+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 0.889 seconds
+[2025-10-27T19:22:03.041+0000] {processor.py:186} INFO - Started process (PID=206) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:22:03.043+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:22:03.046+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:22:03.045+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:22:03.960+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:22:03.973+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:22:04.106+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:22:04.105+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:22:04.151+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:22:04.150+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:22:04.209+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 1.181 seconds
+[2025-10-27T19:22:34.389+0000] {processor.py:186} INFO - Started process (PID=214) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:22:34.391+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:22:34.397+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:22:34.396+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:22:34.910+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:22:34.915+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:22:34.957+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:22:34.957+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:22:34.988+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:22:34.988+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:22:35.020+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 0.651 seconds
+[2025-10-27T19:23:05.375+0000] {processor.py:186} INFO - Started process (PID=222) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:23:05.377+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:23:05.379+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:23:05.378+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:23:05.732+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:23:05.740+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:23:05.784+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:23:05.783+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:23:05.808+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:23:05.808+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:23:05.838+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 0.474 seconds
+[2025-10-27T19:23:36.187+0000] {processor.py:186} INFO - Started process (PID=229) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:23:36.189+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:23:36.191+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:23:36.190+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:23:36.723+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:23:36.731+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:23:36.772+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:23:36.772+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:23:36.796+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:23:36.796+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:23:36.824+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 0.648 seconds
+[2025-10-27T19:24:07.179+0000] {processor.py:186} INFO - Started process (PID=237) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:24:07.182+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:24:07.185+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:24:07.185+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:24:07.668+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:24:07.673+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:24:07.718+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:24:07.717+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:24:07.745+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:24:07.744+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:24:07.788+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 0.621 seconds
+[2025-10-27T19:24:38.162+0000] {processor.py:186} INFO - Started process (PID=245) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:24:38.163+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:24:38.166+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:24:38.165+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:24:38.593+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:24:38.599+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:24:38.659+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:24:38.658+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:24:38.683+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:24:38.683+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:24:38.723+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 0.572 seconds
+[2025-10-27T19:25:09.616+0000] {processor.py:186} INFO - Started process (PID=253) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:25:09.618+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:25:09.620+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:25:09.620+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:25:10.022+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:25:10.027+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:25:10.067+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:25:10.066+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:25:10.360+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:25:10.360+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:25:10.385+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 0.781 seconds
+[2025-10-27T19:25:40.499+0000] {processor.py:186} INFO - Started process (PID=261) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:25:40.502+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:25:40.507+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:25:40.505+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:25:41.055+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:25:41.061+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:25:41.109+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:25:41.108+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:25:41.136+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:25:41.136+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:25:41.172+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 0.701 seconds
+[2025-10-27T19:25:48.675+0000] {processor.py:186} INFO - Started process (PID=268) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:25:48.681+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:25:48.693+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:25:48.686+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:25:51.107+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:25:51.158+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:25:51.371+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:25:51.369+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:25:53.870+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:25:53.869+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:25:54.051+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 5.517 seconds
+[2025-10-27T19:26:30.981+0000] {processor.py:186} INFO - Started process (PID=277) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:26:31.048+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:26:31.084+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:26:31.078+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:26:36.341+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:26:36.370+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:26:36.766+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:26:36.762+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:26:37.047+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:26:37.045+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:26:37.293+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 6.454 seconds
+[2025-10-27T19:27:07.743+0000] {processor.py:186} INFO - Started process (PID=285) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:27:07.748+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:27:07.752+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:27:07.751+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:27:08.487+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:27:08.783+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:27:08.815+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:27:08.814+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:27:08.833+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:27:08.832+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:27:08.858+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 1.127 seconds
+[2025-10-27T19:27:39.166+0000] {processor.py:186} INFO - Started process (PID=293) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:27:39.169+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:27:39.172+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:27:39.171+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:27:39.926+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:27:39.939+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:27:40.004+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:27:40.004+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:27:40.028+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:27:40.028+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:27:40.070+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 0.953 seconds
+[2025-10-27T19:28:24.750+0000] {processor.py:186} INFO - Started process (PID=307) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:28:24.753+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:28:24.761+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:28:24.757+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:28:27.267+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:28:27.271+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:28:27.351+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:28:27.351+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:28:27.383+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:28:27.382+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:28:27.425+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 2.692 seconds
+[2025-10-27T19:28:57.999+0000] {processor.py:186} INFO - Started process (PID=318) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:28:58.001+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:28:58.006+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:28:58.005+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:28:58.649+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:28:58.651+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:28:58.684+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:28:58.684+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:28:58.711+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:28:58.711+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:28:58.747+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 0.757 seconds
+[2025-10-27T19:29:29.651+0000] {processor.py:186} INFO - Started process (PID=326) to work on /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:29:29.658+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/embeddings_to_milvus.py for tasks to queue
+[2025-10-27T19:29:29.677+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:29:29.676+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:29:31.512+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.11/site-packages/pymilvus/client/__init__.py:6 UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+[2025-10-27T19:29:31.516+0000] {processor.py:925} INFO - DAG(s) 'embeddings_to_milvus_uppercase' retrieved from /opt/airflow/dags/embeddings_to_milvus.py
+[2025-10-27T19:29:31.750+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:29:31.749+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-27T19:29:31.794+0000] {logging_mixin.py:190} INFO - [2025-10-27T19:29:31.793+0000] {dag.py:4180} INFO - Setting next_dagrun for embeddings_to_milvus_uppercase to None, run_after=None
+[2025-10-27T19:29:31.856+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/embeddings_to_milvus.py took 2.239 seconds

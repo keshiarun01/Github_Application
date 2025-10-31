@@ -1,0 +1,318 @@
+---
+# docker-compose.yaml
+# (Docker Compose v2 ignores 'version:' and warns, so we omit it.)
+
+x-airflow-common: &airflow-common
+  build:
+    context: .
+    dockerfile: Dockerfile
+  env_file:
+    - .env
+  environment: &airflow-common-env
+    # ---- Core Airflow & Celery ----
+    AIRFLOW__CORE__EXECUTOR: CeleryExecutor
+    AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres/airflow
+    AIRFLOW__CELERY__RESULT_BACKEND: db+postgresql://airflow:airflow@postgres/airflow
+    AIRFLOW__CELERY__BROKER_URL: redis://:@redis:6379/0
+    AIRFLOW__LOGGING__WORKER_LOG_SERVER_PORT: '0'
+
+
+    # From .env
+    AIRFLOW__CORE__FERNET_KEY: ${AIRFLOW__CORE__FERNET_KEY}
+    _AIRFLOW_WWW_USER_USERNAME: ${_AIRFLOW_WWW_USER_USERNAME}
+    _AIRFLOW_WWW_USER_PASSWORD: ${_AIRFLOW_WWW_USER_PASSWORD}
+
+    # Helpful dev settings
+    AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: 'true'
+    AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
+    AIRFLOW__SCHEDULER__ENABLE_HEALTH_CHECK: 'true'
+    # (Optional) if your imports are heavy, uncomment:
+    # AIRFLOW__CORE__DAGBAG_IMPORT_TIMEOUT: '120'
+
+    # Make include/ importable and set a shared export dir
+    PYTHONPATH: /opt/airflow:/opt/airflow/dags:/opt/airflow/include
+    AIRFLOW_EXPORT_DIR: /opt/airflow/data/exports
+
+    # App / SDK creds read by your code (from .env)
+    GITHUB_API_TOKEN: ${GITHUB_API_TOKEN}
+    SNOWFLAKE_USER: ${SNOWFLAKE_USER}
+    SNOWFLAKE_PASSWORD: ${SNOWFLAKE_PASSWORD}
+    SNOWFLAKE_ACCOUNT: ${SNOWFLAKE_ACCOUNT}
+    SNOWFLAKE_WAREHOUSE: ${SNOWFLAKE_WAREHOUSE}
+    SNOWFLAKE_DATABASE: ${SNOWFLAKE_DATABASE}
+    SNOWFLAKE_SCHEMA: ${SNOWFLAKE_SCHEMA}
+    SNOWFLAKE_TABLE: ${SNOWFLAKE_TABLE}
+
+    # AWS creds (boto3 & Airflow AWS provider)
+    AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID}
+    AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY}
+    AWS_DEFAULT_REGION: ${AWS_DEFAULT_REGION}
+
+    # Airflow Variables available to DAGs
+    AIRFLOW_VAR_S3_BUCKET: ${S3_BUCKET}
+    AIRFLOW_VAR_S3_PREFIX: ${S3_PREFIX}
+    AIRFLOW_VAR_SNOWFLAKE_DB: ${SNOWFLAKE_DATABASE}
+    AIRFLOW_VAR_SNOWFLAKE_SCHEMA: ${SNOWFLAKE_SCHEMA}
+    AIRFLOW_VAR_ISSUES_TABLE: ${SNOWFLAKE_TABLE}
+
+     # ---------- Embeddings DAG configs ----------
+    # Parquet you’re embedding:
+    S3_URI: ${S3_URI:-s3://aissueflow/issues_clean/processed_issues.parquet}
+    # Milvus connection (local standalone):
+    MILVUS_URI: ${MILVUS_URI:- milvus:19530}
+    MILVUS_TOKEN: ${MILVUS_TOKEN:-}
+    # Collection / model / batching
+    COLLECTION_NAME: ${COLLECTION_NAME:-ISSUES_EMBEDDINGS_V1}
+    EMBED_MODEL: ${EMBED_MODEL:-sentence-transformers/all-MiniLM-L6-v2}
+    BATCH_SIZE: ${BATCH_SIZE:-512}
+
+  volumes:
+    - ${AIRFLOW_PROJ_DIR:-.}/dags:/opt/airflow/dags
+    - ${AIRFLOW_PROJ_DIR:-.}/logs:/opt/airflow/logs
+    - ${AIRFLOW_PROJ_DIR:-.}/config:/opt/airflow/config
+    - ${AIRFLOW_PROJ_DIR:-.}/plugins:/opt/airflow/plugins
+    - ${AIRFLOW_PROJ_DIR:-.}/data:/opt/airflow/data/
+    - ${AIRFLOW_PROJ_DIR:-.}/include:/opt/airflow/include
+    - ~/.aws:/opt/airflow/.aws:ro
+  user: "${AIRFLOW_UID:-50000}:0"
+  depends_on: &airflow-common-depends-on
+    redis:
+      condition: service_healthy
+    postgres:
+      condition: service_healthy
+
+services:
+  postgres:
+    image: postgres:13
+    environment:
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+      POSTGRES_DB: airflow
+    volumes:
+      - postgres-db-volume:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "airflow"]
+      interval: 10s
+      retries: 5
+      start_period: 5s
+    restart: always
+
+  redis:
+    image: redis:7.2-bookworm
+    expose:
+      - 6379
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 30s
+      retries: 50
+      start_period: 30s
+    restart: always
+
+  airflow-webserver:
+    <<: *airflow-common
+    command: webserver
+    ports:
+      - "8080:8080"
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    restart: always
+    depends_on:
+      <<: *airflow-common-depends-on
+      airflow-init:
+        condition: service_completed_successfully
+
+  airflow-scheduler:
+    <<: *airflow-common
+    command: scheduler
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:8974/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    restart: always
+    depends_on:
+      <<: *airflow-common-depends-on
+      airflow-init:
+        condition: service_completed_successfully
+
+  airflow-worker:
+    <<: *airflow-common
+    command: 
+      - bash
+      - -lc
+      - |
+        set -e
+        airflow connections delete snowflake_default || true
+        airflow connections add snowflake_default \
+          --conn-type snowflake \
+          --conn-host "$SNOWFLAKE_ACCOUNT" \
+          --conn-login "$SNOWFLAKE_USER" \
+          --conn-password "$SNOWFLAKE_PASSWORD" \
+          --conn-schema "$SNOWFLAKE_SCHEMA" \
+          --conn-extra "{\"account\":\"$SNOWFLAKE_ACCOUNT\",\"database\":\"$SNOWFLAKE_DATABASE\",\"schema\":\"$SNOWFLAKE_SCHEMA\",\"warehouse\":\"$SNOWFLAKE_WAREHOUSE\",\"role\":\"ACCOUNTADMIN\",\"client_session_keep_alive\": true}"
+        
+        airflow connections delete aws_default || true
+        airflow connections add aws_default \
+          --conn-type aws \
+          --conn-extra "{\"aws_access_key_id\":\"${AWS_ACCESS_KEY_ID}\",\"aws_secret_access_key\":\"${AWS_SECRET_ACCESS_KEY}\",\"region_name\":\"${AWS_DEFAULT_REGION}\"}"
+
+        # Seed Variables (safe if already set)
+        airflow variables set S3_BUCKET        "${AIRFLOW_VAR_S3_BUCKET:-$S3_BUCKET}"
+        airflow variables set S3_PREFIX        "${AIRFLOW_VAR_S3_PREFIX:-$S3_PREFIX}"
+        airflow variables set SNOWFLAKE_DB     "${AIRFLOW_VAR_SNOWFLAKE_DB:-$SNOWFLAKE_DATABASE}"
+        airflow variables set SNOWFLAKE_SCHEMA "${AIRFLOW_VAR_SNOWFLAKE_SCHEMA:-$SNOWFLAKE_SCHEMA}"
+        airflow variables set ISSUES_TABLE     "${AIRFLOW_VAR_ISSUES_TABLE:-$SNOWFLAKE_TABLE}"
+        airflow variables set GITHUB_API_TOKEN "${AIRFLOW_VAR_GITHUB_API_TOKEN:-$GITHUB_API_TOKEN}"
+        exec airflow celery worker
+    healthcheck:
+      test:
+        - "CMD-SHELL"
+        - 'celery --app airflow.providers.celery.executors.celery_executor.app inspect ping -d "celery@$${HOSTNAME}" || celery --app airflow.executors.celery_executor.app inspect ping -d "celery@$${HOSTNAME}"'
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    environment:
+      <<: *airflow-common-env
+      DUMB_INIT_SETSID: "0"
+    restart: always
+    depends_on:
+      <<: *airflow-common-depends-on
+      airflow-init:
+        condition: service_completed_successfully
+
+  airflow-triggerer:
+    <<: *airflow-common
+    command: triggerer
+    healthcheck:
+      test: ["CMD-SHELL", 'airflow jobs check --job-type TriggererJob --hostname "$${HOSTNAME}"']
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    restart: always
+    depends_on:
+      <<: *airflow-common-depends-on
+      airflow-init:
+        condition: service_completed_successfully
+
+  airflow-init:
+    <<: *airflow-common
+    entrypoint: /bin/bash
+    user: "0:0"                       # run as root so mkdir/chown works
+    volumes:
+      - ${AIRFLOW_PROJ_DIR:-.}:/sources
+    command:
+      - -c
+      - |
+        set -e
+        mkdir -p /sources/logs /sources/dags /sources/plugins
+        chown -R "${AIRFLOW_UID}:0" /sources/{logs,dags,plugins}
+
+        # Initialize Airflow DB
+        airflow db migrate || true
+        airflow users create \
+          --username "${_AIRFLOW_WWW_USER_USERNAME}" \
+          --password "${_AIRFLOW_WWW_USER_PASSWORD}" \
+          --firstname Admin --lastname User --role Admin --email admin@example.com || true
+        echo "Init complete."
+
+  airflow-cli:
+    <<: *airflow-common
+    profiles: [debug]
+    environment:
+      <<: *airflow-common-env
+      CONNECTION_CHECK_MAX_COUNT: "0"
+    command: ["bash", "-c", "airflow"]
+
+  flower:
+    <<: *airflow-common
+    command: celery flower
+    ports:
+      - "5555:5555"
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:5555/"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    restart: always
+    depends_on:
+      <<: *airflow-common-depends-on
+      airflow-init:
+        condition: service_completed_successfully
+
+  # ---------- Milvus stack ----------
+  etcd:
+    image: quay.io/coreos/etcd:v3.5.5
+    environment:
+      - ETCD_AUTO_COMPACTION_RETENTION=1
+      - ETCD_QUOTA_BACKEND_BYTES=4294967296
+      - ETCD_SNAPSHOT_COUNT=10000
+    command: [ "etcd", "-advertise-client-urls", "http://etcd:2379", "-listen-client-urls", "http://0.0.0.0:2379" ]
+    healthcheck:
+      test: ["CMD", "etcdctl", "endpoint", "health", "--endpoints=http://127.0.0.1:2379"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    restart: always
+
+  minio:
+    image: minio/minio:RELEASE.2024-05-10T01-41-38Z
+    environment:
+      - MINIO_ROOT_USER=minioadmin
+      - MINIO_ROOT_PASSWORD=minioadmin
+    command: server /data --console-address ":9001"
+    ports:
+      - "9000:9000"   # S3 API
+      - "9001:9001"   # Web console
+    volumes:
+      - minio_data:/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/ready"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: always
+
+  milvus:
+    image: milvusdb/milvus:v2.4.6
+    # add this on Apple Silicon Macs
+    platform: linux/amd64
+    command: ["milvus", "run", "standalone"]   # <-- REQUIRED
+    depends_on:
+      etcd:
+        condition: service_started
+      minio:
+        condition: service_started
+    environment:
+      ETCD_ENDPOINTS: etcd:2379
+      MINIO_ADDRESS: minio:9000
+      MINIO_ACCESS_KEY: minioadmin
+      MINIO_SECRET_KEY: minioadmin
+      MILVUS_LOG_LEVEL: info
+    ports:
+      - "19530:19530"   # gRPC
+      - "9091:9091"     # metrics
+    volumes:
+      - milvus_data:/var/lib/milvus
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9091/metrics"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: always
+
+
+volumes:
+  postgres-db-volume:
+  milvus_data:
+  minio_data:
+
+
