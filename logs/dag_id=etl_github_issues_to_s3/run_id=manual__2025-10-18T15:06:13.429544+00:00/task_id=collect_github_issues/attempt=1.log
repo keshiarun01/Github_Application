@@ -1,0 +1,59 @@
+[2025-10-18T15:06:34.424+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-10-18T15:06:34.450+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: etl_github_issues_to_s3.collect_github_issues manual__2025-10-18T15:06:13.429544+00:00 [queued]>
+[2025-10-18T15:06:34.474+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: etl_github_issues_to_s3.collect_github_issues manual__2025-10-18T15:06:13.429544+00:00 [queued]>
+[2025-10-18T15:06:34.475+0000] {taskinstance.py:2865} INFO - Starting attempt 1 of 2
+[2025-10-18T15:06:34.514+0000] {taskinstance.py:2888} INFO - Executing <Task(PythonOperator): collect_github_issues> on 2025-10-18 15:06:13.429544+00:00
+[2025-10-18T15:06:34.600+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=134) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-10-18T15:06:34.624+0000] {standard_task_runner.py:72} INFO - Started process 138 to run task
+[2025-10-18T15:06:34.638+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'etl_github_issues_to_s3', 'collect_github_issues', 'manual__2025-10-18T15:06:13.429544+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/git_issues_to_s3.py', '--cfg-path', '/tmp/tmpmjkzjtu4']
+[2025-10-18T15:06:34.641+0000] {standard_task_runner.py:105} INFO - Job 4: Subtask collect_github_issues
+[2025-10-18T15:06:34.808+0000] {task_command.py:467} INFO - Running <TaskInstance: etl_github_issues_to_s3.collect_github_issues manual__2025-10-18T15:06:13.429544+00:00 [running]> on host 5f20705b1fec
+[2025-10-18T15:06:35.179+0000] {taskinstance.py:3131} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='aissueflow' AIRFLOW_CTX_DAG_ID='etl_github_issues_to_s3' AIRFLOW_CTX_TASK_ID='collect_github_issues' AIRFLOW_CTX_EXECUTION_DATE='2025-10-18T15:06:13.429544+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-18T15:06:13.429544+00:00'
+[2025-10-18T15:06:35.183+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-10-18T15:06:35.529+0000] {git_issues_to_s3.py:126} INFO - Target table for upsert: AISSUEFLOW.PUBLIC.ISSUES
+[2025-10-18T15:06:40.762+0000] {git_issues_to_s3.py:84} INFO - Fetched 87 issues from mlflow/mlflow
+[2025-10-18T15:06:45.934+0000] {git_issues_to_s3.py:84} INFO - Fetched 124 issues from numpy/numpy
+[2025-10-18T15:06:45.945+0000] {git_issues_to_s3.py:137} INFO - Total normalized issues across repos: 211
+[2025-10-18T15:06:45.969+0000] {base.py:84} INFO - Retrieving connection 'snowflake_default'
+[2025-10-18T15:06:45.973+0000] {connection.py:399} INFO - Snowflake Connector for Python Version: 3.10.1, Python Version: 3.12.6, Platform: Linux-6.10.14-linuxkit-x86_64-with-glibc2.36
+[2025-10-18T15:06:45.975+0000] {connection.py:1239} INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+[2025-10-18T15:06:48.013+0000] {connection.py:399} INFO - Snowflake Connector for Python Version: 3.10.1, Python Version: 3.12.6, Platform: Linux-6.10.14-linuxkit-x86_64-with-glibc2.36
+[2025-10-18T15:06:48.014+0000] {connection.py:1239} INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+[2025-10-18T15:06:49.676+0000] {cursor.py:1149} INFO - Number of results in first chunk: 1
+[2025-10-18T15:06:49.678+0000] {sql.py:509} INFO - Running statement: SELECT CURRENT_DATABASE(), CURRENT_SCHEMA(), CURRENT_ROLE(), CURRENT_WAREHOUSE(), CURRENT_TIMESTAMP(), parameters: None
+[2025-10-18T15:06:50.256+0000] {cursor.py:1149} INFO - Number of results in first chunk: 1
+[2025-10-18T15:06:50.258+0000] {sql.py:518} INFO - Rows affected: 1
+[2025-10-18T15:06:50.267+0000] {snowflake.py:422} INFO - Rows affected: 1
+[2025-10-18T15:06:50.268+0000] {snowflake.py:423} INFO - Snowflake query id: 01bfcb6a-0000-3a7e-0066-b08b00088006
+[2025-10-18T15:06:50.348+0000] {cursor.py:1149} INFO - Number of results in first chunk: 1
+[2025-10-18T15:06:50.349+0000] {connection.py:762} INFO - closed
+[2025-10-18T15:06:50.813+0000] {connection.py:768} INFO - No async queries seem to be running, deleting session
+[2025-10-18T15:06:50.865+0000] {git_issues_to_s3.py:159} INFO - Snowflake session → DB=AISSUEFLOW SCHEMA=PUBLIC ROLE=ACCOUNTADMIN WH=COMPUTE_WH NOW=2025-10-18 08:06:49.717000-07:00
+[2025-10-18T15:06:50.867+0000] {connection.py:399} INFO - Snowflake Connector for Python Version: 3.10.1, Python Version: 3.12.6, Platform: Linux-6.10.14-linuxkit-x86_64-with-glibc2.36
+[2025-10-18T15:06:50.868+0000] {connection.py:1239} INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+[2025-10-18T15:06:51.928+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/providers/common/sql/hooks/sql.py:283: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return psql.read_sql(sql, con=conn, params=parameters, **kwargs)
+
+[2025-10-18T15:06:52.607+0000] {cursor.py:1149} INFO - Number of results in first chunk: 1
+[2025-10-18T15:06:52.613+0000] {connection.py:762} INFO - closed
+[2025-10-18T15:06:52.672+0000] {connection.py:768} INFO - No async queries seem to be running, deleting session
+[2025-10-18T15:06:53.129+0000] {git_issues_to_s3.py:167} INFO - Snowflake session TIMEZONE=America/Los_Angeles
+[2025-10-18T15:06:53.430+0000] {cursor.py:1149} INFO - Number of results in first chunk: 1
+[2025-10-18T15:06:53.432+0000] {warnings.py:112} WARNING - /opt/***/dags/git_issues_to_s3.py:175: UserWarning: Dataframe contains a datetime with timezone column, but 'use_logical_type=None'. This can result in dateimes being incorrectly written to Snowflake. Consider setting 'use_logical_type = True'
+  success, nchunks, nrows, _ = write_pandas(conn, all_df, stage_table, quote_identifiers=False)
+
+[2025-10-18T15:06:54.045+0000] {cursor.py:1149} INFO - Number of results in first chunk: 1
+[2025-10-18T15:06:58.251+0000] {cursor.py:1149} INFO - Number of results in first chunk: 1
+[2025-10-18T15:06:58.252+0000] {git_issues_to_s3.py:176} INFO - write_pandas → success=True chunks=1 rows=211
+[2025-10-18T15:06:59.469+0000] {cursor.py:1149} INFO - Number of results in first chunk: 1
+[2025-10-18T15:06:59.470+0000] {git_issues_to_s3.py:204} INFO - Merge committed into AISSUEFLOW.PUBLIC.ISSUES
+[2025-10-18T15:06:59.470+0000] {connection.py:762} INFO - closed
+[2025-10-18T15:06:59.523+0000] {connection.py:768} INFO - No async queries seem to be running, deleting session
+[2025-10-18T15:06:59.578+0000] {python.py:240} INFO - Done. Returned value was: 211
+[2025-10-18T15:06:59.621+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-10-18T15:06:59.622+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=etl_github_issues_to_s3, task_id=collect_github_issues, run_id=manual__2025-10-18T15:06:13.429544+00:00, execution_date=20251018T150613, start_date=20251018T150634, end_date=20251018T150659
+[2025-10-18T15:06:59.711+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-10-18T15:06:59.889+0000] {taskinstance.py:3900} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-10-18T15:06:59.901+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
